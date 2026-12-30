@@ -1,17 +1,16 @@
 # Central
 
-**My life was spread across too many apps, so I built one dashboard that pulls it together, scores it like a video game and tells me what to do next.**
+**A full web app I built by directing AI agents. It pulls my scattered data into one place, scores my progress like a video game and saves me an estimated 3+ hours a week.**
 
 **[▶ Try the live demo](https://ongmikey05.github.io/central/)** (sample data, works on phone and laptop)
 
 ![My Player page: Mikey as a 3D character with an overall rating of 70, nine attributes, a locker room of 10 outfits and a list of ways to earn points](docs/img/player.jpg)
 
-| | |
-| --- | --- |
-| **What it is** | A private app I use every day for sleep, gym, skin, uni and job applications |
-| **Data** | Five automatic feeds: Garmin, Hevy, Gmail, [Skinseed](https://github.com/ongmikey05/skin-diary) and Tally |
-| **Main idea** | Nine areas of my life, weighted by how much they matter, become one overall rating out of 99 |
-| **My role** | I came up with the idea, designed it and made the product decisions. I built it in collaboration with AI |
+| **3+ hours** | **5 sources** | **9 goals** | **344 roles** | **150+ updates** |
+| :---: | :---: | :---: | :---: | :---: |
+| saved a week (my estimate) | connected automatically | in one score out of 99 | tracked across 209 companies | shipped in three weeks |
+
+I came up with the idea, designed it and owned every product decision. AI agents wrote the code to my direction. I use the app every day for sleep, gym, skin, uni and job applications.
 
 *Screenshots and the demo use made-up data. My real data stays private.*
 
@@ -20,6 +19,18 @@
 I had plenty of data and no answers. My sleep was in Garmin, my lifts were in Hevy, my applications were in Gmail and my goals were in my head. I couldn't tell whether I was getting better, and normal trackers got boring, so I stopped using them consistently.
 
 NBA 2K never has that problem. You pick your player, see one overall rating, find your weakest attribute and go and work on it. I wanted that loop for my real life.
+
+## Where the 3+ hours come from
+
+These are my own estimates of what I used to do by hand each week.
+
+| Job | Before | Saved a week |
+| --- | --- | ---: |
+| Job admin | Finding roles, checking dates, sorting emails and files | 1.5 hours |
+| Logging | Typing in sleep, gym, skin and puzzle scores | 45 min |
+| Planning | Working out what to do each day | 45 min |
+| Checking apps | Opening each one to see where I stood | 30 min |
+| **Total** | | **3.5 hours** |
 
 ## How it works
 
@@ -44,6 +55,17 @@ The rating took the most thought. I wanted a number that one good day couldn't i
 | It can drop, but only 0.1 a day | A bad day shouldn't make me want to quit |
 
 The rules are in [`docs/model.js`](docs/model.js). You can move each attribute in the demo and watch where the score heads.
+
+## How I directed AI
+
+Anyone can ask AI for an app. Getting one that I'd use every day took managing AI like a team.
+
+- **Clear briefs.** Each piece of work started with what I wanted, what it should look like and how I'd know it was done.
+- **Several agents at once.** One chat worked on the character while others worked on the dashboard and data feeds, and each had to merge its changes safely.
+- **Independent reviewers.** Before big changes went out, separate AI agents that hadn't seen the work tested it, scored it and listed the faults to fix. The case study and demo you're reading went through that too.
+- **Measured feedback.** I learned to say "0.5 cm shorter" instead of "it looks off".
+- **The right model for the job.** A small, cheap model handles the daily imports. Stronger models handle design and code.
+- **Shared memory.** Design rules and handover notes are written down, so a new agent picks up where the last one stopped.
 
 ## The design
 
@@ -81,8 +103,8 @@ Getting clothes right trained the same eye I use on data: small details decide w
 
 ## What it changed for me
 
-- **Less manual logging.** Sleep, gym and puzzle scores arrive on their own.
-- **Faster applications.** Every role, date, email and document is in one place.
+- **3+ hours back a week.** Sleep, gym and puzzle scores arrive on their own, and planning starts from one page.
+- **Faster applications.** 344 roles, with their dates, emails and documents, are in one place.
 - **More consistent routines.** Points and a streak give me a reason to finish the day's habits.
 - **Clearer decisions.** I open one page and know what matters today.
 
@@ -119,7 +141,7 @@ Then open http://localhost:8000.
 
 ## Credits
 
-Designed and directed by **Mikey Ong**, and built in collaboration with AI (Claude by Anthropic).
+Created, designed and directed by **Mikey Ong**. Built in collaboration with AI (Claude by Anthropic).
 [LinkedIn](https://www.linkedin.com/in/mikeyong0) · [More projects](https://github.com/ongmikey05)
 
 Fonts: Manrope and Syne, under the SIL Open Font License ([licences](docs/fonts/LICENSES.txt)). NBA 2K is an inspiration only: this project isn't connected to it and uses none of its artwork. Please don't reuse the pictures of my character.
