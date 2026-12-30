@@ -47,8 +47,8 @@ const SAMPLE = {
 
 // Every outfit: picture number, name, how many angles, and the pieces worth a closer look
 const OUTFITS = [
-  ["12", "Red racer", 3, ["redglasses", "checkgloves", "nine"]],
   ["11", "Grey racer", 3, ["goggles", "gloves", "ten"]],
+  ["12", "Red racer", 3, ["redglasses", "checkgloves", "nine"]],
   ["1", "Pink", 3, ["rhinestone", "chains", "boots"]],
   ["2", "Navy", 3, ["lettering", "chains", "boots"]],
   ["3", "Camo", 3, ["blackglasses", "script", "buckle"]],
