@@ -132,7 +132,7 @@ const PAGES = {
       <section class="g tw3" style="height:300px"><div class="hdr"><h2>Maths practice</h2><span class="mu">For numerical assessments</span></div><div class="big"><b id="mv"></b><span id="ml"></span></div>${chart("maths", "Maths practice score over 12 days")}</section></div>`;
   },
   how() {
-    const src = [["Garmin", "Sleep score and hours, each morning"], ["Hevy", "Gym sessions, weights and reps"], ["Gmail", "Application emails, read only"], ["Skin Diary", "Photos and notes from my own app"], ["Tally", "Daily maths puzzle scores"]];
+    const src = [["Garmin", "Sleep score and hours, each morning"], ["Hevy", "Gym sessions, weights and reps"], ["Gmail", "Application emails, read only"], ["Skinseed", "Photos and notes from my own app"], ["Tally", "Daily maths puzzle scores"]];
     return head("How it works", "Five sources in, one next step out") + `<div class="flow">
       <section class="g"><span class="n">1 · Collect</span><h2>Five automatic feeds</h2><ul>${src.map(([a, b]) => `<li><b>${a}</b><small>${b}</small></li>`).join("")}</ul></section>
       <section class="g"><span class="n">2 · Clean</span><h2>Make it comparable</h2><p>Weigh-ins jump around, so the headline is a 7-day average. It ignores missed days and stays blank with fewer than 3 readings.</p><p>Warm-up sets don't count as real lifting.</p>${chart("weight", "Daily weigh-ins as dots, 7-day average as a line")}</section>

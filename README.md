@@ -9,7 +9,7 @@
 | | |
 | --- | --- |
 | **What it is** | A private app I use every day for sleep, gym, skin, uni and job applications |
-| **Data** | Five automatic feeds: Garmin, Hevy, Gmail, [Skin Diary](https://github.com/ongmikey05/skin-diary) and Tally |
+| **Data** | Five automatic feeds: Garmin, Hevy, Gmail, [Skinseed](https://github.com/ongmikey05/skin-diary) and Tally |
 | **Main idea** | Nine areas of my life, weighted by how much they matter, become one overall rating out of 99 |
 | **My role** | I came up with the idea, designed it and made the product decisions. I built it in collaboration with AI |
 
@@ -104,7 +104,7 @@ The process carries over too: find the real problem, agree what "good" looks lik
 | --- | --- |
 | Private app | HTML, CSS and JavaScript with a synced database, on phone and laptop |
 | 3D character | three.js, with a model shaped from photo measurements |
-| Data feeds | Read-only links to Gmail and Hevy, plus scheduled imports from Garmin, Skin Diary and Tally |
+| Data feeds | Read-only links to Gmail and Hevy, plus scheduled imports from Garmin, Skinseed and Tally |
 | This demo | Plain HTML, CSS and JavaScript with no frameworks, trackers or saved data |
 
 **What's different in the demo:** it is a smaller version with four pages. All data and company names are invented, attributes are set with sliders, and the character is shown as still pictures. The full 3D model of my face stays private.
