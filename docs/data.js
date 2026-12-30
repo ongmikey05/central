@@ -47,8 +47,8 @@ const SAMPLE = {
 
 // Every outfit: picture number, name, how many angles, and the pieces worth a closer look
 const OUTFITS = [
-  ["11", "Grey racer", 3, ["goggles", "gloves", "ten"]],
-  ["12", "Red racer", 3, ["redglasses", "checkgloves", "nine"]],
+  ["9", "Grey racer", 3, ["goggles", "gloves", "ten"]],
+  ["10", "PS2 leather", 3, ["cross", "straps", "glove"]],
   ["1", "Pink", 3, ["rhinestone", "chains", "boots"]],
   ["2", "Navy", 3, ["lettering", "chains", "boots"]],
   ["3", "Camo", 3, ["blackglasses", "script", "buckle"]],
@@ -59,7 +59,7 @@ const OUTFITS = [
   ["8", "Henley", 4, ["clearglasses", "watch", "loafers"]]
 ];
 const PIECES = {
-  redglasses: "Red wrap glasses", checkgloves: "Checker gloves", nine: "Number 09 back", goggles: "Orange goggles", gloves: "Leather gloves", ten: "Number 10 back",
+  cross: "Silver cross", straps: "Buckled sleeves", glove: "Studded glove", goggles: "Orange goggles", gloves: "Leather gloves", ten: "Number 10 back",
   rhinestone: "Rhinestone sleeves", chains: "Cross and jade chains", boots: "Wheat boots", lettering: "Felt lettering", blackglasses: "Black glasses", script: "Script sleeves", buckle: "Silver buckle",
   backcap: "Backwards cap", rabbit: "Rabbit chain", stars: "Star patches", heartcap: "Heart cap", saturn: "Saturn chain", goldstack: "Gold chain stack", hoopshoes: "Basketball shoes", ball: "Basketball",
   clearglasses: "Clear glasses", watch: "Gold watch", loafers: "Penny loafers"

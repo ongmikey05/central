@@ -16,6 +16,7 @@ const ICON = {
 const TABS = [["today", "Today"], ["player", "My Player"], ["career", "Career"], ["how", "How"]];
 
 // ---------- shared pieces ----------
+let dials = 0;
 function dial(score) {
   const stops = [[60, 0], [70, 28], [78, 48], [86, 64], [99, 125]]; // red at 60, green at 99
   let hue = score <= 60 ? 0 : 125;
@@ -23,9 +24,11 @@ function dial(score) {
     const [a, x] = stops[i - 1], [b, y] = stops[i]; hue = Math.round(x + (y - x) * (score - a) / (b - a)); break;
   }
   const o = Math.floor(score + 1e-6), arc = (2 * Math.PI * 60 * Math.min(.975, score / 100)).toFixed(1);
-  return `<div class="ovr"><svg viewBox="0 0 160 160" role="img" aria-label="Overall ${o}"><defs><linearGradient id="dg" x1="0" x2="1"><stop stop-color="hsl(${Math.max(0, hue - 40)} 98% 52%)"/><stop offset="1" stop-color="hsl(${hue} 90% 47%)"/></linearGradient></defs>
+  const id = "dg" + (dials++); // one gradient per dial, so a hidden one can't blank the others
+  // shades around the score's own colour, so 70 reads as a yellowy red and 99 as green
+  return `<div class="ovr"><svg viewBox="0 0 160 160" role="img" aria-label="Overall ${o}" style="overflow:visible"><defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="30" y1="135" x2="130" y2="25" gradientTransform="rotate(116 80 80)"><stop offset="0" stop-color="hsl(${Math.max(0, hue - 12)} 100% 52%)"/><stop offset=".55" stop-color="hsl(${Math.max(0, hue - 3)} 96% 51%)"/><stop offset="1" stop-color="hsl(${hue + 7} 94% 50%)"/></linearGradient></defs>
   <circle cx="80" cy="80" r="76" fill="#353538"/><circle cx="80" cy="80" r="60" fill="none" stroke="#1d1d20" stroke-width="12"/>
-  <circle cx="80" cy="80" r="60" fill="none" stroke="url(#dg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${arc} 500" transform="rotate(-116 80 80)"/>
+  <g transform="rotate(-116 80 80)"><circle cx="80" cy="80" r="60" fill="none" stroke="url(#${id})" stroke-width="12" stroke-linecap="round" stroke-dasharray="${arc} 500" style="filter:drop-shadow(0 0 5px hsl(${hue} 100% 50% / .65))"/></g>
   <circle cx="80" cy="80" r="51" fill="#2c2c2f"/><text x="80" y="59" text-anchor="middle" style="font-size:25px;font-weight:700">OVR</text><text x="80" y="111" text-anchor="middle" style="font-size:58px;font-weight:800">${o}</text></svg></div>`;
 }
 const locker = () => `<section class="g lock"><div class="lk"><div class="hdr"><h2>Locker room</h2><span class="mu">${OUTFITS.length} outfits. Pick one</span></div>
