@@ -4,7 +4,7 @@
 
 **[▶ Try the live demo](https://ongmikey05.github.io/central/)** (sample data, works on phone and laptop)
 
-![My Player page: Mikey as a 3D character with an overall rating of 70, nine attributes, a locker room of 10 outfits and a list of ways to earn points](docs/img/player.jpg)
+![My Player page: Mikey as a 3D character with an overall rating of 70, nine attributes, a locker room of 11 outfits and a list of ways to earn points](docs/img/player.jpg?v=5)
 
 | **3+ hours** | **5 sources** | **9 goals** | **344 roles** | **150+ updates** |
 | :---: | :---: | :---: | :---: | :---: |
@@ -71,7 +71,7 @@ Anyone can ask AI for an app. Getting one that I'd use every day took managing A
 
 **NBA 2K gave me the structure.** The loading screen puts the player front and centre on a dark, clean background. MyPlayer turns a person into attributes you can build. I kept that feeling and used it for real goals.
 
-**Y2K racing games gave me the attitude.** Tracksuits, wraparound glasses, chrome and the energy of picking your car before a race. Two of the outfits come straight from that era: the grey racer and the PS2 leather set.
+**Y2K racing games gave me the attitude.** Tracksuits, wraparound glasses, chrome and the energy of picking your car before a race. Three of the outfits come straight from that era, led by Inazuma (lightning), a grey and cobalt race team set, with Shippu (gale) and the PS2 leather set behind it.
 
 **The rest is a serious dashboard.** I compared eight layouts before choosing this one. Then I kept cutting: fewer colours, fewer words and less repetition.
 
@@ -91,13 +91,13 @@ I also built a second character in a PlayStation 2 style, then dropped it becaus
 
 ## The clothes
 
-![Ten outfits on the 3D character, from a pink zip hoodie to a PS2-style leather set](docs/img/outfits.jpg)
+![Eleven outfits on the 3D character, led by the grey and cobalt Inazuma race set](docs/img/outfits.jpg)
 
-Fashion is how I express myself, so the character had to dress like me. He has 10 outfits. Most copy clothes I own and wear, down to where the hem sits and how the denim is stitched. He changes every day and never wears the same one twice in a row.
+Fashion is how I express myself, so the character had to dress like me. He has 11 outfits. Most copy clothes I own and wear, down to where the hem sits and how the denim is stitched. He changes every day and never wears the same one twice in a row.
 
 ![Accessories close up: glasses, goggles, caps, chains, gloves, a watch, boots, basketball shoes and loafers](docs/img/pieces.jpg)
 
-The accessories do as much work as the clothes. Each look gets its own pieces, like picking your gear before a game: which chain sits with which neckline, goggles for the racer, a watch with the henley. In the demo, the locker room lets you try every outfit and see its pieces up close.
+The accessories do as much work as the clothes. Each look gets its own pieces, like picking your gear before a game: which chain sits with which neckline, goggles for Inazuma, a watch with the henley. In the demo, the locker room lets you try every outfit and see its pieces up close.
 
 Getting clothes right trained the same eye I use on data: small details decide whether people believe the whole thing.
 
